@@ -1,0 +1,28 @@
+Welcome to the Infosec CTF2 wiki!
+
+Here I would like to share information about the Web application Challange provided by Infosec Institute.
+
+***
+
+**Level 1 - http://ctf.infosecinstitute.com/ctf2/exercises/ex1.php**
+
+Precondition: Tested with Chrome (66) and Chromium Browser (64) 
+
+Web page with String field, URL field, and Button
+
+Only String, string://anything is allowed 
+Example Test website, test://123456abcd 
+
+Client-side validation of field entries can be deactivated by adding 
+`<form ..... novalidate="">` in the HTML form. To do so you have to open the Developer Console by pressing F12.
+
+Now everything can be entered, but the function in .js removes the characters that would lead to an XSS-Attack 
+
+Remove max size and pattern variable for one of the two input fields
+
+Remove .replace() from variable you want to use
+
+**XSS Code:**
+`<IMG SRC=/ onerror="alert(String.fromCharCode(69,120,49))"></img>`
+
+The decimal numbers are the letters E, x, and number 1.
