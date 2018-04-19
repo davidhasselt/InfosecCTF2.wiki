@@ -18,8 +18,9 @@ Client-side validation of field entries can be deactivated by adding
 Remove max size and pattern variable for one of the two input fields, which every you would like to use for the XSS-Attack.
 
 Now everything can be entered, but the function in .js removes the characters that would lead to an XSS-Attack. To get around this security measurement you will have to edit the ex1.js file.
-
+`var siteURL = $(".ex1 input[type='url']").val().trim().replace(/</g, "&lt;").replace(/>/g, "&gt;");`
 Remove .replace() from variable you want to use
+`var siteURL = $(".ex1 input[type='url']").val().trim();`
 
 **XSS Code:**
 `<IMG SRC=/ onerror="alert(String.fromCharCode(69,120,49))"></img>`
