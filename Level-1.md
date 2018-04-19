@@ -1,4 +1,3 @@
-# **Level 1**
 http://ctf.infosecinstitute.com/ctf2/exercises/ex1.php
 ## Precondition: Tested with Chrome (66) and Chromium Browser (64) 
 
