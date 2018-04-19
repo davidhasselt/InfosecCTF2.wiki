@@ -15,10 +15,9 @@ Example Test website, test://123456abcd
 
 Client-side validation of field entries can be deactivated by adding 
 `<form ..... novalidate="">` in the HTML form. To do so you have to open the Developer Console by pressing F12.
+Remove max size and pattern variable for one of the two input fields, which every you would like to use for the XSS-Attack.
 
-Now everything can be entered, but the function in .js removes the characters that would lead to an XSS-Attack 
-
-Remove max size and pattern variable for one of the two input fields
+Now everything can be entered, but the function in .js removes the characters that would lead to an XSS-Attack. To get around this security measurement you will have to edit the ex1.js file.
 
 Remove .replace() from variable you want to use
 
