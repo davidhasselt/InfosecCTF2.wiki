@@ -14,13 +14,13 @@ Simply replace the no with a yes and forward the changed GET request
 
 ***
 
-![welcome=yes](https://github.com/davidhasselt/InfosecCTF2/blob/master/CTF2_Lvl11_1.PNG)
+![welcome=yes](https://github.com/davidhasselt/InfosecCTF2/blob/master/CTF2_Lvl11_1.png)
 
 ***
 5. the Website blacklisted us again...
 
 ***
 
-![cookies](https://github.com/davidhasselt/InfosecCTF2/blob/master/CTF2_Lvl1_2.PNG)
+![cookies](https://github.com/davidhasselt/InfosecCTF2/blob/master/CTF2_Lvl1_2.png)
 
 ***
