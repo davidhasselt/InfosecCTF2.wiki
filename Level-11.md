@@ -24,3 +24,7 @@ Simply change up the value of the parameter welcome form no to a yes and forward
 ![cookies](https://github.com/davidhasselt/InfosecCTF2/blob/master/CTF2_Lvl11_2.png)
 
 ***
+6. The next request is a HTTP POST request to the score.php 
+> POST /ctf2/data/scores.php HTTP/1.1
+> action=add&level=11
+Which redirects us to the next level
