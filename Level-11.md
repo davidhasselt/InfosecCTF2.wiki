@@ -21,6 +21,6 @@ Simply replace the no with a yes and forward the changed GET request
 
 ***
 
-![cookies](https://github.com/davidhasselt/InfosecCTF2/blob/master/CTF2_Lvl1_2.png)
+![cookies](https://github.com/davidhasselt/InfosecCTF2/blob/master/CTF2_Lvl11_2.png)
 
 ***
