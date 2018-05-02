@@ -28,11 +28,18 @@ Click the "Start attack" button.
 
 8.In the "Intruder attack" window you can sort the results using the column headers. In this example sort by "Length" and by "Status".
 
-9.The table now provides us with some interesting results for further investigation. By viewing the response in the attack window we can see that request 118 is logged in as "admin".
+9.The table now provides us with some interesting results for further investigation. By viewing the response in the attack window we can see that request 93 is logged in as "admin".
+
+***
+![Bruteforce overview](https://github.com/davidhasselt/InfosecCTF2/blob/master/CTF2_Lvl11_3.PNG)
+***
 
 10.Try to log in with the credentials found by Burp
 Final Credentials
 > username:admin password:princess
 
+***
+![Successfull Login](https://github.com/davidhasselt/InfosecCTF2/blob/master/CTF2_Lvl11_4.PNG)
+***
 credits for this great How-to to Portswigger
 https://support.portswigger.net/customer/portal/articles/1964020-using-burp-to-brute-force-a-login-page
