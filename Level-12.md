@@ -8,29 +8,29 @@ http://ctf.infosecinstitute.com/ctf2/exercises/ex12.php
 
 3.In your browser enter some arbitrary data into to the login page and submit the request.
 
-4. The captured request can be viewed in the Proxy "Intercept" tab.
+4.The captured request can be viewed in the Proxy "Intercept" tab.
 Right click on the request to bring up the context menu.
 Then click "Send to Intruder".
-Note: You can also send requests to the Intruder via the context menu in any location where HTTP requests are shown, such as the site map or Proxy history.
+Note: You can also send requests to the Intruder via the context menu in any location where HTTP requests are shown, such as the sitemap or Proxy history.
 
-5. Go to the Intruder "Positions" tab.
+5.Go to the Intruder "Positions" tab.
 Clear the pre-set payload positions by using the "Clear" button on the right of the request editor.
 Add the "username" and "password" parameter values as positions by highlighting them and using the "Add" button.
-Change the attack to "Cluster bomb" using the "Attack type" drop down menu.
+Change the attack to "Cluster bomb" using the "Attack type" drop-down menu.
 
 6.Go to the "Payloads" tab.
 In the "Payload sets" settings, ensure "Payload set" is "1" and "Payload type" is set to "Simple list".
 In the "Payload options" settings enter some possible usernames. You can do this manually or use a custom or pre-set payload list.
 
-7. Next, in the "Payload Sets" options, change "Payload" set to "2".
-In the "Payload options" settings enter some possible passwords. You can do this manually or using a custom or pre-set list.
+7.Next, in the "Payload Sets" options, change "Payload" set to "2".
+In the "Payload options" settings enter some possible passwords. You can do this manually or use a custom or pre-set list.
 Click the "Start attack" button.
 
-8. In the "Intruder attack" window you can sort the results using the column headers. In this example sort by "Length" and by "Status".
+8.In the "Intruder attack" window you can sort the results using the column headers. In this example sort by "Length" and by "Status".
 
-9. The table now provides us with some interesting results for further investigation. By viewing the response in the attack window we can see that request 118 is logged in as "admin".
+9.The table now provides us with some interesting results for further investigation. By viewing the response in the attack window we can see that request 118 is logged in as "admin".
 
-10. Try to log in with the credentials found by Burp
+10.Try to log in with the credentials found by Burp
 Final Credentials
 > username:admin password:princess
 
