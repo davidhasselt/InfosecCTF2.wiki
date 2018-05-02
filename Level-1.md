@@ -1,5 +1,7 @@
 http://ctf.infosecinstitute.com/ctf2/exercises/ex1.php
-## Precondition: Tested with Chrome (66) and Chromium Browser (64) 
+## Cross-site scripting (XSS)
+
+Precondition: Tested with Chrome (66) and Chromium Browser (64)
 
 1. Web page with String field, URL field, and Button
 Only String, string://anything is allowed 
