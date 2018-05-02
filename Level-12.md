@@ -30,9 +30,8 @@ Change the attack to "Cluster bomb" using the "Attack type" drop-down menu.
 In the "Payload sets" settings, ensure "Payload set" is "1" and "Payload type" is set to "Simple list".
 In the "Payload options" settings enter some possible usernames. You can do this manually or use a custom or pre-set payload list.
 
-
 ***
-![Bruteforce overview](https://github.com/davidhasselt/InfosecCTF2/blob/master/CTF2_Lvl12_02.png)
+![Bruteforce overview](https://github.com/davidhasselt/InfosecCTF2/blob/master/CTF2_Lvl12_03.png)
 ***
 
 7.Next, in the "Payload Sets" options, change "Payload" set to "2".
